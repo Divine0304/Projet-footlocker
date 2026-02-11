@@ -10,7 +10,7 @@ background-image: url('images/Background.png');
 background-size: cover;
 }
 
-.card {
+.card1{
     background-color: white;
     width: 90%;
     max-width: 750px;
@@ -120,19 +120,7 @@ h1{
     subtitle{font-size: 1.8rem;}
     card{padding: 30px 20px;}
 }
-body {
-    margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    background: url('images/Background.png');
-    background-size: cover;
-    font-family: 'Montserrat', sans-serif; 
-}
-
-.card {
+.card2 {
     width: 90%;
     max-width: 750px;
     padding: 50px 40px;
@@ -227,18 +215,6 @@ body {
     box-sizing: content-box;
     margin: 0;
     padding: 0;
-}
-
-body {
-    margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    background-image: url('images/Background.png');
-    background-size: cover;
-    font-family: 'Montserrat', sans-serif;
 }
 
 .card-resultat {
